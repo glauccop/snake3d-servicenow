@@ -1,0 +1,7 @@
+{
+    "scope": "x_snc_snake3d",
+    "scopeId": "48b81f5ef17c4eacb55e85f9f285fdb2",
+    "name": "Snake 3D",
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "packageSourceCodeOnInstance": true
+}

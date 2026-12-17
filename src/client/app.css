@@ -1,0 +1,144 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0a0e1a;
+    overscroll-behavior: none;
+}
+
+#root {
+    height: 100%;
+}
+
+.snake-app {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: #0a0e1a;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.snake-canvas {
+    position: absolute;
+    inset: 0;
+}
+
+.snake-canvas canvas {
+    display: block;
+}
+
+.snake-hud {
+    position: absolute;
+    top: 24px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.snake-hud__stat {
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 0 12px rgba(0, 255, 198, 0.6);
+}
+
+.snake-hud__label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    opacity: 0.55;
+    text-transform: uppercase;
+}
+
+.snake-hud__value {
+    font-size: 34px;
+    font-weight: 700;
+    color: #00ffc6;
+}
+
+.snake-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    text-align: center;
+    background: radial-gradient(circle at center, rgba(10, 14, 26, 0.85), rgba(5, 7, 15, 0.97));
+}
+
+.snake-overlay__title {
+    margin: 0;
+    color: #fff;
+    font-size: 56px;
+    letter-spacing: 6px;
+    text-shadow: 0 0 30px #00ffc6;
+}
+
+.snake-overlay__title span {
+    color: #00ffc6;
+}
+
+.snake-overlay__text {
+    margin: 0;
+    color: #9fb0c8;
+    font-size: 16px;
+    max-width: 420px;
+    line-height: 1.6;
+}
+
+.snake-overlay__final {
+    color: #fff;
+    font-size: 20px;
+}
+
+.snake-overlay__final b {
+    color: #00ffc6;
+    font-size: 28px;
+}
+
+.snake-overlay__keys {
+    color: #d7e2f0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.snake-overlay__keys b {
+    color: #00ffc6;
+}
+
+@media (max-width: 600px) {
+    .snake-hud {
+        top: 16px;
+        gap: 32px;
+    }
+
+    .snake-hud__value {
+        font-size: 26px;
+    }
+
+    .snake-overlay__title {
+        font-size: 38px;
+        letter-spacing: 4px;
+    }
+
+    .snake-overlay__text {
+        font-size: 14px;
+        max-width: 86vw;
+    }
+
+    .snake-overlay__keys {
+        font-size: 12px;
+        padding: 0 16px;
+    }
+}
